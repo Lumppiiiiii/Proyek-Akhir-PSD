@@ -1,0 +1,9 @@
+direction,variant,f0_baru,f0_rasio,F1_rasio,F2_rasio,F3_rasio,durasi_rasio,waktu_s
+f2m,pitch_formant,153.545,0.605,1.06,1.004,1.114,1.0,0.027
+f2m,pitch_formant_terikat,153.985,0.604,0.683,0.959,0.872,1.0,0.013
+f2m,pitch_saja,155.813,0.613,1.202,1.187,1.153,1.0,0.029
+f2m,resample_naif,152.704,0.598,0.657,0.828,0.84,1.7,0.001
+m2f,pitch_formant,261.935,1.698,1.161,1.151,1.143,1.0,0.031
+m2f,pitch_formant_terikat,260.4,1.686,1.513,1.256,1.258,1.0,0.023
+m2f,pitch_saja,259.198,1.68,1.007,0.992,1.013,1.0,0.038
+m2f,resample_naif,259.338,1.679,1.485,1.296,1.339,0.588,0.001
